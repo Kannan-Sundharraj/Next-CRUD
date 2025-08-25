@@ -1,0 +1,14 @@
+.form{
+    padding: 10px 25px;
+}
+.form input{
+    display: block;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.form button{
+    padding: 10px 10px;
+    background-color:aqua;
+    border-radius: 10px;
+}

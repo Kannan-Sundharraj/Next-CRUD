@@ -1,0 +1,29 @@
+.homeBtn, .reqBtn{
+    position: fixed;
+    top: 10px;
+    right: 100px;
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+.reqBtn{
+    position: fixed;
+    top: 10px;
+    right: 200px;
+}
+.requestText{
+    padding: 50px 100px;
+}
+.form{
+    padding: 10px 25px;
+}
+.form input{
+    display: block;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+.form button{
+    padding: 10px 10px;
+    background-color:aqua;
+    border-radius: 10px;
+}

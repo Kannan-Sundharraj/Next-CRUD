@@ -1,0 +1,38 @@
+.home{
+    text-align: center;
+    padding-top: 50px;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    top: 30px;
+    right: 100px;
+}
+.navbar button{
+    margin-right: 20px;
+    padding: 5px 10px;
+    background-color: aqua;
+    border: none;
+    border-radius: 10px;
+}
+.productText{
+    text-align: center;
+    margin-top: 50px;
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 20px;
+}
+.card{
+    /* margin-top: 30px;
+    margin-left: 30px; */
+    height: 60vh;
+    width: 25vw;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.product1, .product2, .product3 {
+    padding-top: 20px;
+}
